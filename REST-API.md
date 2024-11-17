@@ -1,4 +1,5 @@
 ### API end-points (кликабельно)
+Возможные end-point'ы
 <p>
 <a href="https://github.com/user-attachments/assets/30e1c120-00c4-40b2-a4ee-40586d94f82c" target="_blank">
         <img src="https://github.com/user-attachments/assets/30e1c120-00c4-40b2-a4ee-40586d94f82c" alt="API" width="800" height="600">
